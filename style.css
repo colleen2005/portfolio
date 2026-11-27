@@ -654,3 +654,42 @@ button {
         padding: 18px;
     }
 }
+
+/* LINKEDIN CONTACT CARD */
+.contact-card {
+    background: #FFFCF9;
+    border: 1px solid #E9DDD4;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(85, 68, 63, 0.10);
+}
+
+.contact-card h3 {
+    color: #55443F;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.contact-card h3 i {
+    color: #0A66C2;
+    font-size: 24px;
+    margin-right: 8px;
+}
+
+.contact-card a {
+    color: #B98F85;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.contact-card a:hover {
+    color: #55443F;
+    text-decoration: underline;
+}
